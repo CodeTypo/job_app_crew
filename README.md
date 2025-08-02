@@ -1,6 +1,12 @@
 # JobAppCrew Crew
 
-Welcome to the JobAppCrew Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+Welcome to the JobAppCrew Crew project, powered by [crewAI](https://crewai.com). 
+
+**Purpose:**
+This project demonstrates how to build a multi-agent AI system for job application automation using the crewAI framework. It features AI agents that research job opportunities, analyze company profiles, strategically tailor resumes, and prepare comprehensive interview materials. The goal is to showcase collaborative AI agents working together to automate and optimize the job application process.
+
+> **Note:** This project was developed as part of the "Multi AI Agent Systems with crewAI" course.
+> The course itself used an older approach, but I took the effort to update and refactor this project so that it works seamlessly with the latest version of the crewAI framework and matches its newest conventions.
 
 ## Installation
 
@@ -21,11 +27,9 @@ crewai install
 ### Customizing
 
 **Add your `OPENAI_API_KEY` into the `.env` file**
+**Add your `SERPER_API_KEY` into the `.env` file**
 
-- Modify `src/job_app_crew/config/agents.yaml` to define your agents
-- Modify `src/job_app_crew/config/tasks.yaml` to define your tasks
-- Modify `src/job_app_crew/crew.py` to add your own logic, tools and specific args
-- Modify `src/job_app_crew/main.py` to add custom inputs for your agents and tasks
+You can tweak the project output by editing the `job_application_inputs` object in `src/job_app_crew/main.py` to change the input parameters for your agents and tasks.
 
 ## Running the Project
 
@@ -37,18 +41,14 @@ $ crewai run
 
 This command initializes the job_app_crew Crew, assembling the agents and assigning them tasks as defined in your configuration.
 
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
+This example, unmodified, will run the crew to create `interview_materials.md` and `tailored_resume.md` files with the output of research on the specified job posting and company analysis in the root folder.
 
 ## Understanding Your Crew
 
-The job_app_crew Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
+The job_app_crew Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex job application objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
 
-## Support
-
-For support, questions, or feedback regarding the JobAppCrew Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+### Agents:
+- **Researcher**: Analyzes job postings and company information
+- **Profiler**: Creates detailed company and role profiles
+- **Resume Strategist**: Tailors resumes to match job requirements
+- **Interview Preparer**: Generates comprehensive interview preparation materials

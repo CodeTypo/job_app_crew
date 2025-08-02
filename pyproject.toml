@@ -2,7 +2,7 @@
 name = "job_app_crew"
 version = "0.1.0"
 description = "job_app_crew using crewAI"
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Dawid Kupczyk", email = "dawid.kupczyk.dev@gmail.com" }]
 requires-python = ">=3.10,<3.14"
 dependencies = [
     "crewai[tools]>=0.152.0,<1.0.0"
@@ -11,9 +11,6 @@ dependencies = [
 [project.scripts]
 job_app_crew = "job_app_crew.main:run"
 run_crew = "job_app_crew.main:run"
-train = "job_app_crew.main:train"
-replay = "job_app_crew.main:replay"
-test = "job_app_crew.main:test"
 
 [build-system]
 requires = ["hatchling"]
